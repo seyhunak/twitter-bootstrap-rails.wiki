@@ -1,9 +1,13 @@
-First, update your bundle via "bundle update" and run install generator. (Responsive module is seperated.)
+First, update your bundle via "bundle update" and run install generator. 
 So you have to require "bootstrap_and_overrides" file in your application.css.
 
     *= require bootstrap_and_overrides
 
-This file imports Bootstrap and responsive styles for you, also you can override Less variables.
+This file imports Bootstrap and responsive styles for you (Responsive module is seperated.)
 
-For detailed steps please check README file
+If you'd like to alter Bootstrap's own variables, or define your LESS styles inheriting Bootstrap's mixins, you can do so inside bootstrap_and_overrides.css.less:
+
+    @linkColor: #ff0000;
+
+For detailed steps please check README file;
 https://github.com/seyhunak/twitter-bootstrap-rails/blob/master/README.md
