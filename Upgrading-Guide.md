@@ -1,5 +1,14 @@
-First, update your bundle via "bundle update" and run install generator. 
+First, update your bundle via "bundle update" and run install generator
+
+    rails g bootstrap:install
+
 So you have to require "bootstrap_and_overrides" file in your application.css.
+
+Change the line;
+
+    *= require twitter/bootstrap 
+
+in application.css to 
 
     *= require bootstrap_and_overrides
 
