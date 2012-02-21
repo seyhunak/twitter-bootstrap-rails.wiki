@@ -1,4 +1,8 @@
-First, update your bundle via "bundle update" and run install generator
+First, update your bundle via
+
+    bundle update
+
+and run install generator
 
     rails g bootstrap:install
 
