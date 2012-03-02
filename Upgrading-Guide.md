@@ -16,7 +16,7 @@ in application.css to
 
     *= require bootstrap_and_overrides
 
-This file imports Bootstrap and responsive styles for you (Responsive module is seperated.)
+This file imports Bootstrap and responsive styles for you (Responsive module is separated.)
 
 If you'd like to alter Bootstrap's own variables, or define your LESS styles inheriting Bootstrap's mixins, you can do so inside bootstrap_and_overrides.css.less:
 
