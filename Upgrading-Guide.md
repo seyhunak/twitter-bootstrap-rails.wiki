@@ -22,5 +22,9 @@ If you'd like to alter Bootstrap's own variables, or define your LESS styles inh
 
     @linkColor: #ff0000;
 
+### After upgrading
+
+You may need to force a recompile of the less files.  Make a change to bootstrap_and_overrides.css.less or touch the file and restart your server.
+
 For detailed steps please check README file;
 https://github.com/seyhunak/twitter-bootstrap-rails/blob/master/README.md
