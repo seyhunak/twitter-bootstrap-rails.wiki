@@ -1,6 +1,6 @@
 ## Setting Font Awesome
 
-### Add the following lines to your "bootstrap_and_overrides.less" file to use FontAwesome instead of the default icons
+**Add the following lines to your "bootstrap_and_overrides.less" file to use FontAwesome instead of the default icons**
 
 > @fontAwesomeEotPath: asset-path('fontawesome-webfont.eot');
 > @fontAwesomeWoffPath: asset-path('fontawesome-webfont.woff');
