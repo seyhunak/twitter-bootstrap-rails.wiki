@@ -12,8 +12,6 @@ Setting Font Awesome
 
 -> @fontAwesomeTtfPath: asset-path('fontawesome-webfont.ttf');
 
--> @fontAwesomeSvgzPath: asset-path('fontawesome-webfont.svgz');
-
 -> @fontAwesomeSvgPath: asset-path('fontawesome-webfont.svg');
 
 -> @import "fontawesome";
