@@ -6,8 +6,9 @@ Setting Font Awesome
 
 -
 
-    @fontAwesomeEotPath: asset-path('fontawesome-webfont.eot');
-    @fontAwesomeWoffPath: asset-path('fontawesome-webfont.woff');
-    @fontAwesomeTtfPath: asset-path('fontawesome-webfont.ttf');
-    @fontAwesomeSvgPath: asset-path('fontawesome-webfont.svg');
+    @fontAwesomeEotPath:  'fontawesome-webfont.eot';
+    @fontAwesomeWoffPath: 'fontawesome-webfont.woff';
+    @fontAwesomeTtfPath:  'fontawesome-webfont.ttf';
+    @fontAwesomeSvgzPath: 'fontawesome-webfont.svgz';
+    @fontAwesomeSvgPath:  'fontawesome-webfont.svg';
     @import "fontawesome";
