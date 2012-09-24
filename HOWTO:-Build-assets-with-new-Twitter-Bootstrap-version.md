@@ -1,8 +1,8 @@
 This article was written to help you fix problems with twitter-bootstrap-gem after bumping original twitter-bootstrap version.
 
-So, if you encounter issues with
+So, if you updated gem and encounter issues with
 
-  * glyphicons
+  * glyphicons styles
   * old bootstrap version of javascript or css files
   * improper javascript calls
 
