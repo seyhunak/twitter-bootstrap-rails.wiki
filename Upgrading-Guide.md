@@ -31,4 +31,5 @@ https://github.com/seyhunak/twitter-bootstrap-rails/blob/master/README.md
 
 ### Glyphicons is showing two icons
 
-Bootstrap changed the icon classes and simplified it from <i class="icon icon-home"></i> to <i class="icon-home"></i>
+Bootstrap changed the icon classes and simplified it from 
+`<i class="icon icon-home"></i>` to `<i class="icon-home"></i>`
