@@ -26,6 +26,10 @@ If you'd like to alter Bootstrap's own variables, or define your LESS styles inh
 
 You may need to force a recompile of the less files.  Make a change to bootstrap_and_overrides.css.less or touch the file and restart your server.
 
+You may also want to bump the version number of your assets. To do this, open config/application.rb
+
+`config.assets.version = '1.0'`
+
 For detailed steps please check README file;
 https://github.com/seyhunak/twitter-bootstrap-rails/blob/master/README.md
 
