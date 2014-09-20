@@ -1,1 +1,1 @@
-The installer creates an English translation file for you and copies it to config/locales/en.bootstrap.yml. Customize it to your liking, as we do not overwrite new values when upgrading.
+The installer creates an English translation file for you and copies it to ```config/locales/en.bootstrap.yml```. Customize it to your liking, as we do not overwrite new values when upgrading.
