@@ -1,5 +1,3 @@
-## Generating layouts and views
-
 You can run following generators to get started with Bootstrap quickly.
 
 Layout (generates Bootstrap compatible layout) - (Haml and Slim supported)
