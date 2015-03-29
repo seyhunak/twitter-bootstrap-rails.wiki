@@ -1,0 +1,1 @@
+https://github.com/seyhunak/twitter-bootstrap-rails/wiki/Bages,-Labels,-and-Glyphicons#
