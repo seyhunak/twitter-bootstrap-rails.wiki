@@ -10,9 +10,9 @@ Label:
 
 Fontawesome Icons:
 ```erb
-<%= icon(:refresh) %> <i class="fa fa-refresh"></i>
+<%= fa_icon(:refresh) %> <i class="fa fa-refresh"></i>
 
-<%= icon(:refresh, {:tag => :span}) %> <span class="fa fa-refresh"></span>
+<%= fa_icon(:refresh, {:tag => :span}) %> <span class="fa fa-refresh"></span>
 ```
 
 Glyph (with Glyphicons enabled in bootstrap_overrides):
